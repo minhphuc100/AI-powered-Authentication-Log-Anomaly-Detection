@@ -1,7 +1,3 @@
-Slide lam nhu chapter 9
-
-
-
 What my group gonna do: Authentication Log Anomaly Detection for Brute Force / Account Abuse
 
 Scope ?
